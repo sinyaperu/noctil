@@ -1,16 +1,64 @@
 ---
+import BaseLayout from "../components/BaseLayout.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="ABOUT" active="ABOUT">
+	<section class="content">
+		<div class="profile card">
+			<div class="profile-icon">
+			</div>
+			<div>
+				<p class="profile-name">深夜ぺる</p>
+				<p class="note">
+					Illustration / Movie / 
+					AviUtl2 Script / UTAU
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="content">
+		<h2>ABOUT ME</h2>
+		<p>
+			イラストやドット絵を描いたり、
+			動画を作ったり、ちょっとしたツールを作ったりしています。
+		</p>
+		<p>無機質で淡い色合い、少し寂しげな雰囲気が好きです。</p>
+	</section>
+
+	<section class="content">
+		<h2>LINKS</h2>
+			<a href="#" class="link-card card">
+				<div>
+					<p>X / Twitter</p>
+				</div>
+				<span class="link-arrow">→</span>
+			</a>
+
+			<a href="#" class="link-card card">
+				<div>
+					<p>ニコニコ動画</p>
+					<span class="note">スクリプト紹介 / UTAUカバー</span>
+				</div>
+				<span class="link-arrow">→</span>
+			</a>
+	</section>
+
+	<section class="content">
+		<h2>UPDATE LOG</h2>
+		<div class="update-list">
+			<div class="update-item">
+				<time>2026.12.18</time>
+				<span>noctil を公開しました。</span>
+			</div>
+			<div class="update-item">
+				<time>2026.12.01</time>
+				<span>新しい制作活動を開始しました。</span>
+			</div>
+			<div class="update-item">
+				<time>2026.11.15</time>
+				<span>サイトの制作を始めました。</span>
+			</div>
+		</div>
+	</section>
+</BaseLayout>

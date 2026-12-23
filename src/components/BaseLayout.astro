@@ -1,0 +1,37 @@
+---
+import Header from "./Header.astro";
+import Navigation from "./Navigation.astro";
+import Footer from "./Footer.astro";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  active: string;
+}
+
+const { title, active } = Astro.props;
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#e6ecf2" />
+    <title>{title} | noctil</title>
+  </head>
+
+  <body>
+    <div class="site-container" id="top">
+      <Header />
+      <Navigation active={active} />
+
+      <main>
+        <h1 class="page-title">{title}</h1>
+        <slot />
+      </main>
+
+      <Footer />
+    </div>
+  </body>
+</html>

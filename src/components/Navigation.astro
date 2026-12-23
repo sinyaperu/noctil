@@ -1,0 +1,29 @@
+---
+interface Props {
+  active: string;
+}
+
+const { active } = Astro.props;
+
+const links = [
+  { name: "ABOUT", href: "/" },
+  { name: "SCRIPT", href: "/script/" },
+  { name: "UTAU", href: "/utau/" },
+  { name: "GUIDELINE", href: "/guideline/" },
+];
+---
+
+<nav class="navigation" aria-label="メインナビゲーション">
+  {links.map((link) => (
+    <a
+      href={link.href}
+      class:list={[
+        "nav-link",
+        { active: active === link.name },
+      ]}
+      aria-current={active === link.name ? "page" : undefined}
+    >
+      {link.name}
+    </a>
+  ))}
+</nav>
